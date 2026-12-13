@@ -76,9 +76,9 @@ I'm an MCA student at **RV College of Engineering (RVCE), Bengaluru**, passionat
 
 ## 🚀 Featured Projects
 
-### 1. Intelligent Resume Screening & Job Recommendation System
+### 1. Intelligent Resume Screening & Job Matching System
 
-A Python-based intelligent system designed to automate resume screening, extract candidate skills, rank applicants and recommend suitable job opportunities.
+A Python-based intelligent system designed to automate resume screening, extract candidate skills, rank applicants and matching suitable job opportunities.
 
 **Key Features:**
 - Automated resume processing.
@@ -86,7 +86,7 @@ A Python-based intelligent system designed to automate resume screening, extract
 - ATS-oriented scoring.
 - Candidate ranking.
 - Bulk resume analysis.
-- Job recommendation workflows.
+- Job matching workflows.
 
 **Technologies:** Python, NLP, Machine Learning, SQLite.
 
